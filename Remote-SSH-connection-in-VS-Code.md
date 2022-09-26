@@ -23,4 +23,4 @@ Host ai_remote
 **Close Connection**\
 To close the SSH Connection press Ctrl+Shift+P, enter "Close connection" and select "Remote: Close Remote Connection".
 
-For visual instructions watch this [youtube video](https://www.youtube.com/watch?v=lKXMyln_5q4&t=360s).
+For visual instructions watch this [youtube video](https://www.youtube.com/watch?v=lKXMyln_5q4).
