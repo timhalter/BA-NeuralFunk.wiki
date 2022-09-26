@@ -18,4 +18,5 @@ Host ai_remote
 7. Press Ctrl+Shift+P again and enter "Remote-SSH". Select the option "Connect to Host..." and then choose your server alias to connect to the server.
 8. Open the explorer on the left menu and select "Open Folder". Click on "Ok" to open the /root/ folder of the server.
 9. Make sure you have selected the right interpreter. Press Ctrl+Shift+P, search for "Python: Select Interpreter" and select the Python 3.8.13 ('py38':conda) Interpreter.
-10. Open a new Terminal and navigate to a directory of your choice to execute some code.
+10. Open a new Terminal in VS Code (Terminal->New Terminal) and activate your anaconda environment if not automatically done already by entering `conda activate py38`.
+
