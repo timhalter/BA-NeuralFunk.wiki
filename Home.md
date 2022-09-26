@@ -1,7 +1,7 @@
 Welcome to the BA-NeuralFunk wiki!
 
 **How to connect to the AI-Server with VS Code SSH-Remote**
-1. Install the "Remote - SSH" Extension
+1. Open VS Code and Install the "Remote - SSH" Extension
 2. Press Ctrl+Shift+P to Open the Command Palette
 3. Enter "Remote-SSH" and select the option "Open SSH Configuration File". 
 4. Pick the first option to create a new config file in your local .ssh directory
