@@ -20,5 +20,5 @@ Host ai_remote
 9. Make sure you have selected the right interpreter. Press Ctrl+Shift+P, search for "Python: Select Interpreter" and select the Python 3.8.13 ('py38':conda) Interpreter.
 10. Open a new Terminal in VS Code (Terminal->New Terminal) and activate your anaconda environment if not automatically done already by entering `conda activate py38`.
 
-**Close Connection**
+**Close Connection**\
 To close the SSH Connection press Ctrl+Shift+P, enter "Close connection" and select "Remote: Close Remote Connection".
